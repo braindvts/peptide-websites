@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-Then open the URL shown in the terminal (usually **http://localhost:5173**).
+Then open the URL shown in the terminal (usually **http://localhost:5173/**).
 
 Click **Yes, I am 21+** on the age gate to enter the site.
 
